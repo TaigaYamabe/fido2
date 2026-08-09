@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    JBoss EAP deployment descriptor.
+    Prevents conflicts between JBoss EAP's built-in modules and the libraries
+    bundled in this WAR (Jackson, SLF4J, Spring, etc.).
+-->
+<jboss-deployment-structure xmlns="urn:jboss:deployment-structure:1.2">
+    <deployment>
+        <exclusions>
+            <!-- Use the Jackson bundled in the WAR (required by webauthn-server-core) -->
+            <module name="com.fasterxml.jackson.core.jackson-core" />
+            <module name="com.fasterxml.jackson.core.jackson-databind" />
+            <module name="com.fasterxml.jackson.core.jackson-annotations" />
+        </exclusions>
+        <dependencies>
+            <!-- PostgreSQL driver is registered as a JBoss EAP module -->
+            <module name="org.postgresql.jdbc" />
+        </dependencies>
+    </deployment>
+</jboss-deployment-structure>

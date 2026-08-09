@@ -1,0 +1,21 @@
+date:2026-08-08 16:32:26	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Registration options error: error
+date:2026-08-08 16:32:26	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Login verification failed: sig fail
+date:2026-08-08 16:32:26	thread:main	X-Track:	level:INFO 	logger:org.example.domain.service.UserServiceImpl      	message:Registered new user: username=alice
+date:2026-08-08 16:33:08	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Registration options error: error
+date:2026-08-08 16:33:08	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Login verification failed: sig fail
+date:2026-08-08 16:33:08	thread:main	X-Track:	level:INFO 	logger:org.example.domain.service.UserServiceImpl      	message:Registered new user: username=alice
+date:2026-08-08 16:33:47	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Registration options error: error
+date:2026-08-08 16:33:47	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Login verification failed: sig fail
+date:2026-08-08 16:33:48	thread:main	X-Track:	level:INFO 	logger:org.example.domain.service.UserServiceImpl      	message:Registered new user: username=alice
+date:2026-08-08 16:45:51	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Registration options error: error
+date:2026-08-08 16:45:51	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Login verification failed: sig fail
+date:2026-08-08 16:45:52	thread:main	X-Track:	level:INFO 	logger:org.example.domain.service.UserServiceImpl      	message:Registered new user: username=alice
+date:2026-08-08 17:09:58	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Registration options error: error
+date:2026-08-08 17:09:58	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Login verification failed: sig fail
+date:2026-08-08 17:09:59	thread:main	X-Track:	level:INFO 	logger:org.example.domain.service.UserServiceImpl      	message:Registered new user: username=alice
+date:2026-08-08 17:12:35	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Registration options error: error
+date:2026-08-08 17:12:35	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Login verification failed: sig fail
+date:2026-08-08 17:12:35	thread:main	X-Track:	level:INFO 	logger:org.example.domain.service.UserServiceImpl      	message:Registered new user: username=alice
+date:2026-08-08 17:19:57	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Registration options error: error
+date:2026-08-08 17:19:57	thread:main	X-Track:	level:WARN 	logger:org.example.app.webauthn.WebAuthnController     	message:Login verification failed: sig fail
+date:2026-08-08 17:19:57	thread:main	X-Track:	level:INFO 	logger:org.example.domain.service.UserServiceImpl      	message:Registered new user: username=alice
